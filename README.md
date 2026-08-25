@@ -1,4 +1,4 @@
-# Open Doctor 🏥⚖️
+# Open Doctor ⚖️
 
 <p align="center">
   <em>Sistema de Gestión Jurídica Open Source</em>
